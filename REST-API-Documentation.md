@@ -17,14 +17,14 @@
 
 Examples:
 Here is a standard way to use the api:
-https://192.168.1.40:9119/auth?username=test&password=test 
+https://192.168.1.40:9119/auth\?username=test&password=test 
 
-https://192.168.1.40:9119/uid?mac=\<mac\>&token=\<token from last query\>
+https://192.168.1.40:9119/uid?mac= \<mac\> &token= \<token from last query\>
 
-https://192.168.1.40:9119/client?uid=\<uid from last query\>&last=10&token=\<token\>
+https://192.168.1.40:9119/client?uid= \<uid from last query\> &last=10&token= \<token\>
 
 OR
 
-https://192.168.1.40:9119/client?uid=\<uid from last query\>&from=2014-05-01-01:01:01&to=2014-07-01-01:01:01&format=yyyy-mm-dd-hh24:mi:ss&token=\<token\>
+https://192.168.1.40:9119/client?uid= \<uid from last query\> &from=2014-05-01-01:01:01&to=2014-07-01-01:01:01&format=yyyy-mm-dd-hh24:mi:ss&token= \<token\>
 
-https://192.168.1.40:9119/count?at=\<timestamp>&format=\<format\>&type=[bfwr]&token=\<token\>
+https://192.168.1.40:9119/count?at= \<timestamp\> &format= \<format\> &type=[bfwr]&token= \<token\>
