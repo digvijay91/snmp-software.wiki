@@ -4,7 +4,7 @@
 4. The following APIs are supported as of 21/08/14, 10:00 am:
     1. Getting UID for a specific mac (url: /uid)
         * GET Parameters to pass: mac
-        * Note that mac address has to be comma separated, and any leading 0s should be omitted.
+        * Note that mac address has to be colon separated, and any leading 0s in each octet should be omitted.
     1. Getting information for a specific client or specific access point (url: /ap or /client)
         * To make client requests use /client URL and to make ap requests use /ap url.
         * For both data can be accessed using "last" or "standard-from-to" type queries.
