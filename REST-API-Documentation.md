@@ -13,7 +13,7 @@
     1. Getting count information (url: /count)
         * Between two time periods (arguments that need to be passed: _from_, _to_, _format_)
         * At a specific point in time (arguments that need to be passed: _at_, _format_, _type_)
-        * _from_, _to_ and _format_ are similar to above. **_type_** is used to aggregate data according to building,floor, wing and room. In _type_ the first characters (in lowercase) should be passed for building, floor , wing and room. Example: if you want to aggregate data according to building and floor, then pass _type_=bf
+        * _from_, _to_ and _format_ are similar to above. **_type_** is used to aggregate data according to building,floor, wing and room. In _type_ the first characters (in lowercase) should be passed for building, floor , wing and room. Additionaly, the character "u" can be passed to know the Universal IDs(uids) of the devices connected in that location, aggregated on the basis of the earlier parameters. Example: if you want to aggregate data according to building and floor, then pass _type_=bf
     1. Sudo API (url: /su/get or su/put)
         * This is a privileged API which allows the user to "get" devices' uids by email or rollno (arguments to pass: _rollno_ ) Note that even though it is named rollno, you may pass an email_id also (email is in beta).
         * Also it allows you to change the access level of a uid. Currently only two acess levels are allowed 0 and 1. 1 allows all information to pass through client APIs. 0 allows none. (arguments that need to be passed: _uid_, _access_)
