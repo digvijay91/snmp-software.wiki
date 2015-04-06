@@ -1,7 +1,7 @@
 1. All queries are made using sending GET HTTPS requests to the server on ip=192.168.1.40 and port 9119 (i.e. https://192.168.1.40:9119)
 2. Each call has to pass a token, verifying the user. (i.e. has a GET argument : &token=\<token\>)
 3. To get a token you need to call: /auth?username=\<username\>&password=\<password\> the only query made without a token.
-4. The following APIs are supported as of 21/08/14, 10:00 am:
+4. The following APIs are supported as of 06/04/14:
     1. Getting UID for a specific mac (url: /uid)
         * GET Parameters to pass: mac
         * Note that mac address has to be colon separated, and any leading 0s in each octet should be omitted.
