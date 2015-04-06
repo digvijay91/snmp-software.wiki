@@ -17,7 +17,8 @@
     1. Sudo API (url: /su/get or su/put)
         * This is a privileged API which allows the user to "get" devices' uids by email or rollno (arguments to pass: _rollno_ ) Note that even though it is named rollno, you may pass an email_id also (email is in beta).
         * Also it allows you to change the access level of a uid. Currently only two acess levels are allowed 0 and 1. 1 allows all information to pass through client APIs. 0 allows none. (arguments that need to be passed: _uid_, _access_)
-
+    1. Getting label information (url: /label/get)
+        *  This API allows one to know the AP uid to location mapping in terms of the building,floor,wing,room. To use this API, no extra arguments need to be passed.
 
 Examples:
 Here is a standard way to use the api:
